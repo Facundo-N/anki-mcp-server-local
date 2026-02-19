@@ -1,0 +1,7 @@
+mcp
+requests
+yt-dlp
+beautifulsoup4
+pymupdf
+pdfplumber
+pillow
